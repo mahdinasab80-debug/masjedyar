@@ -1,0 +1,7 @@
+{
+  "name": "مسجد یار - مدیریت هوشمند مسجد",
+  "description": "An AI-powered application for mosque communities to organize cultural programs, break down tasks using AI, and manage volunteers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
